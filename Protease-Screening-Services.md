@@ -1,0 +1,2 @@
+Creative Bioarray provides access to a fully defined, flexible profiling and screening service for potential drug inhibitors of protease targets in drug discovery. Our flexible services of over 50 proteases spanning across cysteine, metalloproteinases, serine, threonine, aspartic families and other [protease targets](https://dda.creative-bioarray.com/protease-screening.html) have been designed to facilitate your drug discovery process.
+
